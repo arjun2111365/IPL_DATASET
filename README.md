@@ -39,4 +39,4 @@ In this project, I practiced:
 ---
 
 ## Status
-Work in progress: groupby analysis
+Work in progress: matches.csv merge + win/loss analysis
