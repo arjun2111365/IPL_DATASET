@@ -19,6 +19,7 @@ In this project, I practiced:
 - Using `.loc` and `.iloc`
 - Extracting specific rows and columns
 - Basic data exploration techniques
+- Data visualization through matplotlib.pyplot and seaborn
 
 ---
 
@@ -27,16 +28,12 @@ In this project, I practiced:
 - Row selection
 - Column selection
 - Index-based vs label-based selection
+- Basic statistical analysis
+- Creating bar charts,pie charts and scatter plot
 
----
 
-## What I'm learning next
-- groupby() for analysis
-- sorting data for rankings
-- aggregations (sum, mean, count)
-- merging datasets (matches + deliveries)
 
----
 
-## Status
-Work in progress: matches.csv merge + win/loss analysis
+
+
+
